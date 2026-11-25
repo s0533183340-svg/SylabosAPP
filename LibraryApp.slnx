@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="BL/BL.csproj" Id="43982900-a252-4165-87ab-db9fe4ecccee" />
+  <Project Path="DAL/DAL.csproj" Id="b358f0c8-18e0-4211-8615-c35f749057df" />
+  <Project Path="LibraryApp/LibraryApp.csproj" />
+  <Project Path="UI_WPF/UI_WPF.csproj" Id="9bc129e8-e03e-4538-ae46-d48e887f4cbd" />
+</Solution>
