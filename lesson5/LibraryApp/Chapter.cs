@@ -1,8 +1,8 @@
 ﻿using System;
 
-namespace DAL
+namespace LibraryApp
 {
-    public class Chapter
+    internal class Chapter
     {
         public int Id { get; set; }
         public virtual Book ParentBook { get; set; }

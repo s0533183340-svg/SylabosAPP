@@ -2,9 +2,9 @@
 using System.Collections.Generic;
 using System.ComponentModel.DataAnnotations;
 
-namespace DAL
+namespace LibraryApp
 {
-    public class Book
+    internal class Book
     {
         public int BookId { get; set; }
         [Required]

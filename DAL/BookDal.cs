@@ -6,13 +6,13 @@ namespace DAL
 {
     public class BookDAL
     {
-        public List<Book> GetAll()
+        public List<Entities.Book> GetAll()
         {
             using var db = new LibraryContext();
             return db.Books.ToList();
         }
 
-        public void AddNew(Book book)
+        public void AddNew(Entities.Book book)
         {
             using var db = new LibraryContext();
             db.Books.Add(book);
